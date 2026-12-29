@@ -8,13 +8,14 @@
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlist[itemize]{topsep=0pt, itemsep=0pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize]{topsep=2pt, itemsep=2pt, parsep=0pt, partopsep=0pt}
 
 % Section heading: bold, centred
+% Stretchable glue (plus ...fill) spreads the content over the full page
 \newcommand{\cvsection}[1]{%
-  \vspace{16pt}%
+  \vspace{16pt plus 2fill}%
   \centerline{\textbf{#1}}%
-  \vspace{8pt}%
+  \vspace{8pt plus 0.5fill}%
 }
 
 % Entry: bold title / location on the first line, subtitle / dates on the second
@@ -26,7 +27,7 @@
   \textbf{#1} \hfill #2 \\
   \textbf{#3} \hfill #4\par
 }
-\newcommand{\cvgap}{\vspace{0.7em}}
+\newcommand{\cvgap}{\vspace{0.7em plus 1fill}}
 
 \begin{document}
 
